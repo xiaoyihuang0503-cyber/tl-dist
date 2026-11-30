@@ -33,13 +33,13 @@
       "server": "原初之火"
     },
     {
-      "title": "【担保】1,0000游戏币【1元=357.14金币】",
-      "price_rmb": 28.0,
-      "coin_amount": 10000,
-      "rate": 357.14,
-      "server": "全服通用"
+      "title": "【担保】5,0000游戏币【1元=568.18金币】",
+      "price_rmb": 88.0,
+      "coin_amount": 50000,
+      "rate": 568.18,
+      "server": "原初之火"
     }
   ],
-  "fetched_at": "2026-11-30T03:51:11Z",
+  "fetched_at": "2026-11-30T14:43:16Z",
   "source": "jiaoyimao"
 }
