@@ -1,45 +1,24 @@
 {
   "ok": true,
-  "fire_price_rmb": 0.0028,
-  "median_rate": 357.14,
-  "listings_count": 6,
+  "fire_price_rmb": 0.03,
+  "median_rate": 33.33,
+  "listings_count": 2,
   "sample_listings": [
     {
-      "title": "【担保】1,0000游戏币【1元=192.31金币】",
-      "price_rmb": 52.0,
+      "title": "【担保】1,0000游戏币【1元=33.33金币】",
+      "price_rmb": 300.0,
       "coin_amount": 10000,
-      "rate": 192.31,
-      "server": "原初之火"
-    },
-    {
-      "title": "【担保】1,0000游戏币【1元=357.14金币】",
-      "price_rmb": 28.0,
-      "coin_amount": 10000,
-      "rate": 357.14,
-      "server": "安卓服务器"
-    },
-    {
-      "title": "【担保】1,0000游戏币【1元=357.14金币】",
-      "price_rmb": 28.0,
-      "coin_amount": 10000,
-      "rate": 357.14,
+      "rate": 33.33,
       "server": "全服通用"
     },
     {
-      "title": "【担保】5,0000游戏币【1元=568.18金币】",
-      "price_rmb": 88.0,
-      "coin_amount": 50000,
-      "rate": 568.18,
-      "server": "原初之火"
-    },
-    {
-      "title": "【担保】1,0000游戏币【1元=357.14金币】",
-      "price_rmb": 28.0,
+      "title": "【担保】1,0000游戏币【1元=21.74金币】",
+      "price_rmb": 460.0,
       "coin_amount": 10000,
-      "rate": 357.14,
+      "rate": 21.74,
       "server": "原初之火"
     }
   ],
-  "fetched_at": "2026-12-02T18:32:11Z",
+  "fetched_at": "2026-12-03T20:08:32Z",
   "source": "jiaoyimao"
 }
