@@ -12,13 +12,6 @@
       "server": "原初之火"
     },
     {
-      "title": "【担保】50000游戏币【1元=568.18游戏币】",
-      "price_rmb": 88.0,
-      "coin_amount": 50000,
-      "rate": 568.18,
-      "server": "原初之火"
-    },
-    {
       "title": "【担保】10000游戏币【1元=357.14游戏币】",
       "price_rmb": 28.0,
       "coin_amount": 10000,
@@ -31,8 +24,15 @@
       "coin_amount": 10000,
       "rate": 357.14,
       "server": "全服通用"
+    },
+    {
+      "title": "【担保】50000游戏币【1元=568.18游戏币】",
+      "price_rmb": 88.0,
+      "coin_amount": 50000,
+      "rate": 568.18,
+      "server": "原初之火"
     }
   ],
-  "fetched_at": "2026-12-22T17:44:08Z",
+  "fetched_at": "2026-12-22T22:29:33Z",
   "source": "jiaoyimao"
 }
