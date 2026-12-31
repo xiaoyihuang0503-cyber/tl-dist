@@ -5,11 +5,18 @@
   "listings_count": 4,
   "sample_listings": [
     {
-      "title": "【担保】1,0000游戏币【1元=909.09游戏币】",
-      "price_rmb": 11.0,
-      "coin_amount": 10000,
+      "title": "【担保】5,0000游戏币【1元=909.09游戏币】",
+      "price_rmb": 55.0,
+      "coin_amount": 50000,
       "rate": 909.09,
-      "server": "原初之火"
+      "server": "全服通用"
+    },
+    {
+      "title": "【担保】10000游戏币【1元=357.14游戏币】",
+      "price_rmb": 28.0,
+      "coin_amount": 10000,
+      "rate": 357.14,
+      "server": "全服通用"
     },
     {
       "title": "【担保】10000游戏币【1元=357.14游戏币】",
@@ -24,15 +31,8 @@
       "coin_amount": 50000,
       "rate": 568.18,
       "server": "原初之火"
-    },
-    {
-      "title": "【担保】10000游戏币【1元=357.14游戏币】",
-      "price_rmb": 28.0,
-      "coin_amount": 10000,
-      "rate": 357.14,
-      "server": "全服通用"
     }
   ],
-  "fetched_at": "2026-12-31T11:45:12Z",
+  "fetched_at": "2026-12-31T19:03:18Z",
   "source": "jiaoyimao"
 }
