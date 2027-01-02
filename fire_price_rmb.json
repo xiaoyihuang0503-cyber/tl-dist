@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "fire_price_rmb": 0.0018,
-  "median_rate": 568.18,
+  "fire_price_rmb": 0.0028,
+  "median_rate": 357.14,
   "listings_count": 4,
   "sample_listings": [
     {
@@ -19,10 +19,10 @@
       "server": "安卓服务器"
     },
     {
-      "title": "【担保】50000游戏币【1元=568.18游戏币】",
-      "price_rmb": 88.0,
-      "coin_amount": 50000,
-      "rate": 568.18,
+      "title": "【担保】1000游戏币【1元=333.33游戏币】",
+      "price_rmb": 3.0,
+      "coin_amount": 1000,
+      "rate": 333.33,
       "server": "原初之火"
     },
     {
@@ -33,6 +33,6 @@
       "server": "原初之火"
     }
   ],
-  "fetched_at": "2027-01-01T21:53:35Z",
+  "fetched_at": "2027-01-02T02:20:13Z",
   "source": "jiaoyimao"
 }
